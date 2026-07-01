@@ -1,0 +1,28 @@
+# Xcode user state
+*.xcuserstate
+xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+
+# Build artifacts
+build/
+DerivedData/
+*.o
+*.dSYM/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# macOS
+.DS_Store
+
+# CocoaPods / Carthage (not used, included for safety)
+Pods/
+Carthage/Build/
+
+# Fastlane (not used)
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
