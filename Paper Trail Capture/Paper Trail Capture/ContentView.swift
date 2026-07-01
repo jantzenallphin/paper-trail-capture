@@ -2,20 +2,26 @@
 //  ContentView.swift
 //  Paper Trail Capture
 //
-//  Created by Jantzen Allphin on 6/30/26.
+//  App root: owns the single `SessionStore`, hosts the session list inside a
+//  `NavigationStack`, and routes to `SessionDetailView` for a selected session.
+//  The store is injected into the environment so every screen shares one source
+//  of truth.
 //
 
 import SwiftUI
 
 struct ContentView: View {
+    @State private var store = SessionStore()
+    @State private var path: [Session] = []
+
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        NavigationStack(path: $path) {
+            SessionListView(path: $path)
+                .navigationDestination(for: Session.self) { session in
+                    SessionDetailView(sessionID: session.id)
+                }
         }
-        .padding()
+        .environment(store)
     }
 }
 
