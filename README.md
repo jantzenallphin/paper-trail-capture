@@ -38,7 +38,7 @@ VisionKit, code signing, and free-provisioning sideload with its 7-day re-sign c
    ```
 2. In Xcode, select the project (blue icon) → **Signing & Capabilities** → set
    **Team** to your personal Apple ID. Leave **Automatically manage signing** checked.
-   The bundle identifier is `com.jantzenallphin.paper-trail-capture`.
+   The bundle identifier is `com.jantzenallphin.Paper-Trail-Capture`.
 3. Plug in your iPhone and pick it as the run destination in the top toolbar.
 4. Press **⌘R** (Build & Run).
 5. The first run fails with *"Could not launch — your developer is not trusted."*
